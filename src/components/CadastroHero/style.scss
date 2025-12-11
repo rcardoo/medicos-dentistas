@@ -1,0 +1,58 @@
+@import '../../_variaveis.scss';
+
+.cadastro-hero {
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  gap: 30px;
+  text-align: center;
+  width: 90%;
+  margin: 0 auto;
+  padding-top: 30px;
+  padding-bottom: 30px;
+
+  .cadastro-titulo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    h1 {
+      font-size: 40px;
+    }
+  }
+
+  .cadastro-cards {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+    .cadastro-card {
+      width: 350px;
+      height: 150px;
+      border-radius: 10px;
+      border: 1px solid $black;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-around;
+      text-align: center;
+    }
+  }
+}
+
+@media (max-width: 834px) {
+
+  .cadastro-hero{
+    height: auto;
+    gap: 20px;
+  }
+  
+  .cadastro-cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+}

@@ -1,0 +1,75 @@
+@import "../../_variaveis.scss";
+
+.impacto {
+  background-color: $white;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  
+
+  .container-impacto-titulo {
+    width: 50%;
+    margin-left: 15%;
+
+    h2 {
+      font-size: 40px;
+      color: $black;
+    }
+    p {
+      color: $black;
+    }
+  }
+
+  .container-impacto-cards {
+    display: flex;
+    justify-content: space-around;
+    width: 90%;
+    margin: 0 auto;
+
+    .card-impacto {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      text-align: center;
+
+      border: 2px solid $black;
+      color: $black;
+      width: 300px;
+      height: 190px;
+      border-radius: 10px;
+
+      h3 {
+        color: $green-primary;
+        font-size: 30px;
+      }
+    }
+  }
+}
+
+@media (max-width: 834px) {
+  .impacto {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    height: auto;
+    gap: 40px;
+
+    .container-impacto-titulo {
+      width: 90%;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .container-impacto-cards {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+
+      .card-impacto {
+        width: 90%;
+      }
+    }
+  }
+}
